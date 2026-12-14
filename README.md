@@ -11,7 +11,7 @@ mantenida del proyecto, publicada aquí para usarla en mis proyectos.
 
 ## Descarga
 
-[Última versión](../../releases/latest):
+[Última versión](https://github.com/wonk3210123-ship-it/x360ce/releases/latest):
 
 | Archivo | Descripción |
 |---|---|
